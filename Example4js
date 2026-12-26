@@ -1,0 +1,8 @@
+
+let mark=65;
+
+if(mark>=50){
+    console.log("chovy");
+} else {
+    console.log("zdjd");
+}
